@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkpoint 12 — wa-order.js</title>
+  <style>
+    body { font-family: monospace; padding: 24px; background: #1e1e1e; color: #d4d4d4; }
+    h1 { color: #9cdcfe; margin-bottom: 4px; }
+    .meta { color: #6a9955; margin-bottom: 16px; font-size: 0.9em; }
+    pre { background: #252526; padding: 16px; border-radius: 6px; overflow: auto;
+           border: 1px solid #3c3c3c; white-space: pre-wrap; word-break: break-all; }
+  </style>
+</head>
+<body>
+  <h1>Checkpoint 12</h1>
+  <p class="meta">Arquivo: /Users/natacruger/Documents/Ecommerce Aurora flores e presentes/assets/wa-order.js</p>
+  <pre>(function () {
+  var WA_NUMBER = &#x27;5511952891465&#x27;;
+
+  /* ─── helpers ─────────────────────────────────────── */
+
+  function getProductName() {
+    if (window.meta &amp;&amp; window.meta.product &amp;&amp; window.meta.product.variants) {
+      var name = window.meta.product.variants[0] &amp;&amp; window.meta.product.variants[0].name;
+      if (name) return name.replace(/\s*-\s*Default Title$/i, &#x27;&#x27;).trim();
+    }
+    var selectors = [&#x27;.product__title h1&#x27;, &#x27;.product__title&#x27;, &#x27;h1.product__title&#x27;, &#x27;h1&#x27;];
+    for (var i = 0; i &lt; selectors.length; i++) {
+      var el = document.querySelector(selectors[i]);
+      if (el &amp;&amp; el.textContent.trim()) return el.textContent.trim();
+    }
+    return document.title;
+  }
+
+  function getProductPrice() {
+    var selectors = [&#x27;.price__current .money&#x27;, &#x27;.price .money&#x27;, &#x27;.price-item--regular&#x27;, &#x27;.price__regular&#x27;];
+    for (var i = 0; i &lt; selectors.length; i++) {
+      var el = document.querySelector(selectors[i]);
+      if (el &amp;&amp; el.textContent.trim()) return el.textContent.trim();
+    }
+    if (window.meta &amp;&amp; window.meta.product &amp;&amp; window.meta.product.variants &amp;&amp; window.meta.product.variants[0]) {
+      var cents = window.meta.product.variants[0].price;
+      return &#x27;R$ &#x27; + (cents / 100).toLocaleString(&#x27;pt-BR&#x27;, { minimumFractionDigits: 2 });
+    }
+    return &#x27;&#x27;;
+  }
+
+  /* ─── ler campos do app TPO ─────────────────────────
+     O TPO sincroniza os valores preenchidos como inputs
+     hidden com name=&quot;properties[Nome do Campo]&quot; dentro
+     do form[action=&quot;/cart/add&quot;]. Também lê diretamente
+     inputs/selects visíveis como fallback.             */
+
+  function readTPOField(form, fieldName) {
+    // hidden input gerado pelo TPO
+    var hidden = form ? form.querySelector(&#x27;input[name=&quot;properties[&#x27; + fieldName + &#x27;]&quot;]&#x27;) : null;
+    if (hidden &amp;&amp; hidden.value.trim()) return hidden.value.trim();
+
+    // fallback: qualquer input/select/textarea com placeholder ou label relacionado
+    var allInputs = document.querySelectorAll(&#x27;input[type=&quot;date&quot;], input[type=&quot;time&quot;], select, textarea&#x27;);
+    for (var i = 0; i &lt; allInputs.length; i++) {
+      var el = allInputs[i];
+      var label = &#x27;&#x27;;
+      if (el.id) {
+        var lbl = document.querySelector(&#x27;label[for=&quot;&#x27; + el.id + &#x27;&quot;]&#x27;);
+        if (lbl) label = lbl.textContent;
+      }
+      var placeholder = el.placeholder || &#x27;&#x27;;
+      var combined = (label + &#x27; &#x27; + placeholder).toLowerCase();
+      var field = fieldName.toLowerCase();
+      if (combined.indexOf(field.split(&#x27; &#x27;)[0]) !== -1 &amp;&amp; el.value.trim()) {
+        return el.value.trim();
+      }
+    }
+    return &#x27;&#x27;;
+  }
+
+  function readTPODate(form) {
+    var val = readTPOField(form, &#x27;Data de Entrega Desejada&#x27;);
+    if (!val) {
+      var dateInput = document.querySelector(&#x27;input[type=&quot;date&quot;]&#x27;);
+      if (dateInput &amp;&amp; dateInput.value) val = dateInput.value;
+    }
+    if (!val) return &#x27;&#x27;;
+    // formatar YYYY-MM-DD → DD/MM/YYYY
+    var parts = val.split(&#x27;-&#x27;);
+    if (parts.length === 3) return parts[2] + &#x27;/&#x27; + parts[1] + &#x27;/&#x27; + parts[0];
+    return val;
+  }
+
+  function readTPOTime(form) {
+    var val = readTPOField(form, &#x27;Hora da Entrega&#x27;);
+    if (!val) {
+      var timeInput = document.querySelector(&#x27;input[type=&quot;time&quot;]&#x27;);
+      if (timeInput &amp;&amp; timeInput.value) val = timeInput.value;
+    }
+    // tenta selects com &quot;hora&quot; no nome/label
+    if (!val) {
+      var selects = document.querySelectorAll(&#x27;select&#x27;);
+      for (var i = 0; i &lt; selects.length; i++) {
+        var s = selects[i];
+        var n = (s.name + &#x27; &#x27; + (s.getAttribute(&#x27;aria-label&#x27;) || &#x27;&#x27;)).toLowerCase();
+        if (n.indexOf(&#x27;hora&#x27;) !== -1 &amp;&amp; s.value &amp;&amp; s.value !== &#x27;0&#x27;) { val = s.value; break; }
+      }
+    }
+    return val;
+  }
+
+  function readTPOMessage(form) {
+    var val = readTPOField(form, &#x27;Adicione sua Mensagem&#x27;);
+    if (!val) val = readTPOField(form, &#x27;Mensagem&#x27;);
+    if (!val) {
+      var ta = document.querySelector(&#x27;textarea&#x27;);
+      if (ta &amp;&amp; ta.value.trim() &amp;&amp; ta.placeholder &amp;&amp; ta.placeholder.toLowerCase().indexOf(&#x27;mensagem&#x27;) !== -1) {
+        val = ta.value.trim();
+      }
+    }
+    return val;
+  }
+
+  /* Lê os extras selecionados no carrossel do TPO.
+     TPO marca com quantity &gt; 0 os items selecionados,
+     guardando-os como inputs hidden &quot;properties[Deixe...]&quot;. */
+  function readTPOExtras(form) {
+    // 1. hidden input com lista separada por vírgula
+    var hidden = form ? form.querySelector(&#x27;input[name*=&quot;Deixe&quot;]&#x27;) : null;
+    if (hidden &amp;&amp; hidden.value.trim()) return hidden.value.trim();
+
+    // 2. campos de quantidade do carrossel visível
+    var qtyInputs = document.querySelectorAll(&#x27;input[type=&quot;number&quot;][min=&quot;0&quot;]&#x27;);
+    var selected = [];
+    for (var i = 0; i &lt; qtyInputs.length; i++) {
+      var inp = qtyInputs[i];
+      var qty = parseInt(inp.value, 10);
+      if (qty &gt; 0) {
+        // tenta obter o label do item
+        var container = inp.closest(&#x27;[class*=&quot;option&quot;], [class*=&quot;item&quot;], [class*=&quot;product&quot;]&#x27;);
+        var label = &#x27;&#x27;;
+        if (container) {
+          var titleEl = container.querySelector(&#x27;p, span, div, h3, h4&#x27;);
+          if (titleEl) label = titleEl.textContent.trim().split(&#x27;\n&#x27;)[0].trim();
+        }
+        if (!label) label = inp.name || (&#x27;Item &#x27; + (i + 1));
+        selected.push(qty + &#x27;x &#x27; + label);
+      }
+    }
+    return selected.length ? selected.join(&#x27;, &#x27;) : &#x27;&#x27;;
+  }
+
+  /* ─── construir mensagem WA ─────────────────────────── */
+
+  function buildWaMessage(productName, date, time, extras, message) {
+    var msg = &#x27;🌸 *Pedido — Aurora Flores e Presentes*\n\n&#x27;;
+    msg += &#x27;*Produto:* &#x27; + productName + &#x27;\n&#x27;;
+    if (date)    msg += &#x27;*📅 Data:* &#x27; + date + &#x27;\n&#x27;;
+    if (time)    msg += &#x27;*⏰ Horário:* &#x27; + time + &#x27;\n&#x27;;
+    if (extras)  msg += &#x27;*🍫 Adicional:* &#x27; + extras + &#x27;\n&#x27;;
+    if (message) msg += &#x27;*💌 Mensagem:* &#x27; + message + &#x27;\n&#x27;;
+    msg += &#x27;\nAguardo o retorno para confirmar endereço e pagamento 😊&#x27;;
+    return msg;
+  }
+
+  function buildWaLink(productName, date, time, extras, message) {
+    return &#x27;https://wa.me/&#x27; + WA_NUMBER + &#x27;?text=&#x27; + encodeURIComponent(
+      buildWaMessage(productName, date, time, extras, message)
+    );
+  }
+
+  /* ─── UI do card shadcn ─────────────────────────────── */
+
+  function hideShopifyCheckout() {
+    var btns = document.querySelectorAll(
+      &#x27;.product-form__buttons, shopify-accelerated-checkout, .shopify-payment-button, form.installment&#x27;
+    );
+    btns.forEach(function (el) { el.style.display = &#x27;none&#x27;; });
+    var forms = document.querySelectorAll(&#x27;form[action=&quot;/cart/add&quot;]&#x27;);
+    forms.forEach(function (f) {
+      f.addEventListener(&#x27;submit&#x27;, function (e) { e.preventDefault(); });
+    });
+  }
+
+  function updateSummary(card, date, time, extras, message) {
+    var rows = [];
+    if (date)    rows.push({ icon: &#x27;📅&#x27;, label: &#x27;Data&#x27;, value: date });
+    if (time)    rows.push({ icon: &#x27;⏰&#x27;, label: &#x27;Horário&#x27;, value: time });
+    if (extras)  rows.push({ icon: &#x27;🍫&#x27;, label: &#x27;Adicional&#x27;, value: extras });
+    if (message) rows.push({ icon: &#x27;💌&#x27;, label: &#x27;Mensagem&#x27;, value: message });
+
+    var summaryEl = card.querySelector(&#x27;.aw-summary&#x27;);
+    if (!summaryEl) return;
+
+    if (rows.length === 0) {
+      summaryEl.style.display = &#x27;none&#x27;;
+      return;
+    }
+
+    summaryEl.style.display = &#x27;block&#x27;;
+    summaryEl.innerHTML =
+      &#x27;&lt;p class=&quot;aw-summary__title&quot;&gt;Resumo do pedido&lt;/p&gt;&#x27; +
+      &#x27;&lt;ul class=&quot;aw-summary__list&quot;&gt;&#x27; +
+        rows.map(function (r) {
+          return &#x27;&lt;li class=&quot;aw-summary__item&quot;&gt;&lt;span class=&quot;aw-summary__icon&quot;&gt;&#x27; + r.icon + &#x27;&lt;/span&gt;&lt;span class=&quot;aw-summary__label&quot;&gt;&#x27; + r.label + &#x27;&lt;/span&gt;&lt;span class=&quot;aw-summary__value&quot;&gt;&#x27; + r.value + &#x27;&lt;/span&gt;&lt;/li&gt;&#x27;;
+        }).join(&#x27;&#x27;) +
+      &#x27;&lt;/ul&gt;&#x27;;
+  }
+
+  function injectWaUI() {
+    var productForm = document.querySelector(&#x27;form[action=&quot;/cart/add&quot;]&#x27;);
+    if (!productForm) return;
+
+    var productName = getProductName();
+    var price = getProductPrice();
+
+    hideShopifyCheckout();
+
+    var container = document.createElement(&#x27;div&#x27;);
+    container.className = &#x27;aw-card&#x27;;
+    container.innerHTML =
+      &#x27;&lt;div class=&quot;aw-card__header&quot;&gt;&#x27; +
+        &#x27;&lt;div class=&quot;aw-card__header-left&quot;&gt;&#x27; +
+          &#x27;&lt;p class=&quot;aw-card__eyebrow&quot;&gt;Fazer pedido&lt;/p&gt;&#x27; +
+          (price ? &#x27;&lt;p class=&quot;aw-card__price&quot;&gt;&#x27; + price + &#x27;&lt;/p&gt;&#x27; : &#x27;&#x27;) +
+        &#x27;&lt;/div&gt;&#x27; +
+        &#x27;&lt;span class=&quot;aw-badge&quot;&gt;Disponível&lt;/span&gt;&#x27; +
+      &#x27;&lt;/div&gt;&#x27; +
+      &#x27;&lt;div class=&quot;aw-separator&quot;&gt;&lt;/div&gt;&#x27; +
+      /* live summary — começa escondido */
+      &#x27;&lt;div class=&quot;aw-summary&quot; style=&quot;display:none;&quot;&gt;&lt;/div&gt;&#x27; +
+      /* CTA */
+      &#x27;&lt;a class=&quot;aw-btn&quot; id=&quot;aw-wa-btn&quot; href=&quot;#&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;&#x27; +
+        &#x27;&lt;svg width=&quot;20&quot; height=&quot;20&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;currentColor&quot; aria-hidden=&quot;true&quot;&gt;&#x27; +
+          &#x27;&lt;path d=&quot;M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z&quot;/&gt;&#x27; +
+          &#x27;&lt;path d=&quot;M12 0C5.373 0 0 5.373 0 12c0 2.124.554 4.118 1.528 5.848L.057 23.5l5.797-1.522A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.014-1.373l-.36-.213-3.44.903.919-3.358-.235-.344A9.818 9.818 0 0 1 2.182 12c0-5.42 4.398-9.818 9.818-9.818 5.42 0 9.818 4.398 9.818 9.818 0 5.42-4.398 9.818-9.818 9.818z&quot;/&gt;&#x27; +
+        &#x27;&lt;/svg&gt;&#x27; +
+        &#x27;Pedir pelo WhatsApp&#x27; +
+      &#x27;&lt;/a&gt;&#x27; +
+      &#x27;&lt;div class=&quot;aw-trust&quot;&gt;&#x27; +
+        &#x27;&lt;span class=&quot;aw-trust__item&quot;&gt;&lt;svg width=&quot;13&quot; height=&quot;13&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z&quot;/&gt;&lt;/svg&gt;Pagamento seguro&lt;/span&gt;&#x27; +
+        &#x27;&lt;span class=&quot;aw-trust__dot&quot;&gt;&lt;/span&gt;&#x27; +
+        &#x27;&lt;span class=&quot;aw-trust__item&quot;&gt;&lt;svg width=&quot;13&quot; height=&quot;13&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;10&quot;/&gt;&lt;polyline points=&quot;12 6 12 12 16 14&quot;/&gt;&lt;/svg&gt;Até 90 min&lt;/span&gt;&#x27; +
+        &#x27;&lt;span class=&quot;aw-trust__dot&quot;&gt;&lt;/span&gt;&#x27; +
+        &#x27;&lt;span class=&quot;aw-trust__item&quot;&gt;&lt;svg width=&quot;13&quot; height=&quot;13&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 17z&quot;/&gt;&lt;/svg&gt;Atendimento 24h&lt;/span&gt;&#x27; +
+      &#x27;&lt;/div&gt;&#x27;;
+
+    productForm.parentNode.insertBefore(container, productForm.nextSibling);
+
+    /* ─── atualizar link ao clicar (captura tudo na hora) ── */
+    var btn = document.getElementById(&#x27;aw-wa-btn&#x27;);
+    if (btn) {
+      btn.addEventListener(&#x27;click&#x27;, function (e) {
+        e.preventDefault();
+        var form = document.querySelector(&#x27;form[action=&quot;/cart/add&quot;]&#x27;);
+        var date    = readTPODate(form);
+        var time    = readTPOTime(form);
+        var extras  = readTPOExtras(form);
+        var message = readTPOMessage(form);
+        var url = buildWaLink(productName, date, time, extras, message);
+        updateSummary(container, date, time, extras, message);
+        window.open(url, &#x27;_blank&#x27;, &#x27;noopener&#x27;);
+      });
+    }
+
+    /* ─── atualizar summary ao vivo conforme usuário preenche ── */
+    function refresh() {
+      var form = document.querySelector(&#x27;form[action=&quot;/cart/add&quot;]&#x27;);
+      var date    = readTPODate(form);
+      var time    = readTPOTime(form);
+      var extras  = readTPOExtras(form);
+      var message = readTPOMessage(form);
+      updateSummary(container, date, time, extras, message);
+      if (btn) btn.href = buildWaLink(productName, date, time, extras, message);
+    }
+
+    // atualiza ao preencher campos
+    document.addEventListener(&#x27;change&#x27;, refresh);
+    document.addEventListener(&#x27;input&#x27;, refresh);
+
+    // initial — aguarda TPO injetar os campos
+    setTimeout(refresh, 1000);
+  }
+
+  if (document.readyState === &#x27;loading&#x27;) {
+    document.addEventListener(&#x27;DOMContentLoaded&#x27;, injectWaUI);
+  } else {
+    injectWaUI();
+  }
+})();
+</pre>
+</body>
+</html>

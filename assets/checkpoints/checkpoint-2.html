@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkpoint 2 — wa-order.js</title>
+  <style>
+    body { font-family: monospace; padding: 24px; background: #1e1e1e; color: #d4d4d4; }
+    h1 { color: #9cdcfe; margin-bottom: 4px; }
+    .meta { color: #6a9955; margin-bottom: 16px; font-size: 0.9em; }
+    pre { background: #252526; padding: 16px; border-radius: 6px; overflow: auto;
+           border: 1px solid #3c3c3c; white-space: pre-wrap; word-break: break-all; }
+  </style>
+</head>
+<body>
+  <h1>Checkpoint 2</h1>
+  <p class="meta">Arquivo: /Users/natacruger/Documents/Ecommerce Aurora flores e presentes/assets/wa-order.js</p>
+  <pre>(function () {
+  var WA_NUMBER = &#x27;5511952891465&#x27;;
+
+  var EXTRAS = [
+    { label: &#x27;Sem adicional&#x27;, value: &#x27;&#x27; },
+    { label: &#x27;Barra Milka (+ R$ 15,00)&#x27;, value: &#x27;Barra Milka&#x27; },
+    { label: &#x27;Barra Lacta (+ R$ 12,00)&#x27;, value: &#x27;Barra Lacta&#x27; },
+    { label: &#x27;KitKat (+ R$ 12,00)&#x27;, value: &#x27;KitKat&#x27; },
+    { label: &#x27;Ferrero Rocher 3un (+ R$ 20,00)&#x27;, value: &#x27;Ferrero Rocher 3un&#x27; },
+    { label: &#x27;Caixa de Bombons Sortidos (+ R$ 25,00)&#x27;, value: &#x27;Caixa de Bombons Sortidos&#x27; },
+    { label: &#x27;Pelúcia Urso (+ R$ 35,00)&#x27;, value: &#x27;Pelúcia Urso&#x27; },
+    { label: &#x27;Vela Aromática (+ R$ 18,00)&#x27;, value: &#x27;Vela Aromática&#x27; },
+    { label: &#x27;Cartão de Mensagem Personalizado (Grátis)&#x27;, value: &#x27;Cartão de Mensagem Personalizado&#x27; },
+  ];
+
+  function getProductName() {
+    if (window.meta &amp;&amp; window.meta.product &amp;&amp; window.meta.product.variants) {
+      return window.meta.product.variants[0] &amp;&amp; window.meta.product.variants[0].name
+        ? window.meta.product.variants[0].name.replace(/\s*-\s*Default Title$/i, &#x27;&#x27;).trim()
+        : &#x27;&#x27;;
+    }
+    var selectors = [
+      &#x27;.product__title h1&#x27;,
+      &#x27;.product__title&#x27;,
+      &#x27;h1.product__title&#x27;,
+      &#x27;h1&#x27;,
+    ];
+    for (var i = 0; i &lt; selectors.length; i++) {
+      var el = document.querySelector(selectors[i]);
+      if (el &amp;&amp; el.textContent.trim()) return el.textContent.trim();
+    }
+    return document.title;
+  }
+
+  function getProductPrice() {
+    var selectors = [&#x27;.price__current .money&#x27;, &#x27;.price .money&#x27;, &#x27;.price-item--regular&#x27;, &#x27;.price__regular&#x27;];
+    for (var i = 0; i &lt; selectors.length; i++) {
+      var el = document.querySelector(selectors[i]);
+      if (el &amp;&amp; el.textContent.trim()) return el.textContent.trim();
+    }
+    if (window.meta &amp;&amp; window.meta.product &amp;&amp; window.meta.product.variants &amp;&amp; window.meta.product.variants[0]) {
+      var cents = window.meta.product.variants[0].price;
+      return &#x27;R$ &#x27; + (cents / 100).toLocaleString(&#x27;pt-BR&#x27;, { minimumFractionDigits: 2 });
+    }
+    return &#x27;&#x27;;
+  }
+
+  function buildWaLink(productName, extra) {
+    var msg = &#x27;Olá! Quero fazer um pedido 🌸\n\n&#x27;;
+    msg += &#x27;*Produto:* &#x27; + productName + &#x27;\n&#x27;;
+    if (extra) msg += &#x27;*Adicional:* &#x27; + extra + &#x27;\n&#x27;;
+    msg += &#x27;\nAguardo o retorno para confirmar endereço, entrega e forma de pagamento 😊&#x27;;
+    return &#x27;https://wa.me/&#x27; + WA_NUMBER + &#x27;?text=&#x27; + encodeURIComponent(msg);
+  }
+
+  function hideShopifyCheckout() {
+    // Botão &quot;Adicionar ao carrinho&quot;
+    var btns = document.querySelectorAll(
+      &#x27;.product-form__buttons, shopify-accelerated-checkout, .shopify-payment-button, form.installment&#x27;
+    );
+    btns.forEach(function (el) { el.style.display = &#x27;none&#x27;; });
+
+    // Remove submit de qualquer form de produto para evitar envio acidental
+    var forms = document.querySelectorAll(&#x27;form[action=&quot;/cart/add&quot;]&#x27;);
+    forms.forEach(function (f) {
+      f.addEventListener(&#x27;submit&#x27;, function (e) { e.preventDefault(); });
+    });
+  }
+
+  function injectWaUI() {
+    var productForm = document.querySelector(&#x27;form[action=&quot;/cart/add&quot;]&#x27;);
+    if (!productForm) return; // não é página de produto
+
+    var productName = getProductName();
+    var price = getProductPrice();
+
+    hideShopifyCheckout();
+
+    // Container principal
+    var container = document.createElement(&#x27;div&#x27;);
+    container.className = &#x27;aurora-wa-order&#x27;;
+
+    // Seletor de adicionais
+    var extrasHtml = EXTRAS.map(function (e) {
+      return &#x27;&lt;option value=&quot;&#x27; + e.value + &#x27;&quot;&gt;&#x27; + e.label + &#x27;&lt;/option&gt;&#x27;;
+    }).join(&#x27;&#x27;);
+
+    container.innerHTML =
+      &#x27;&lt;div class=&quot;aurora-wa-price&quot;&gt;&#x27; + (price ? price : &#x27;&#x27;) + &#x27;&lt;/div&gt;&#x27; +
+      &#x27;&lt;div class=&quot;aurora-wa-extras&quot;&gt;&#x27; +
+        &#x27;&lt;label class=&quot;aurora-wa-extras__label&quot;&gt;Deseja adicionar algo especial? 🍫&lt;/label&gt;&#x27; +
+        &#x27;&lt;select class=&quot;aurora-wa-extras__select&quot; id=&quot;aurora-extra-select&quot;&gt;&#x27; + extrasHtml + &#x27;&lt;/select&gt;&#x27; +
+      &#x27;&lt;/div&gt;&#x27; +
+      &#x27;&lt;a class=&quot;aurora-wa-btn&quot; id=&quot;aurora-wa-btn&quot; href=&quot;&#x27; + buildWaLink(productName, &#x27;&#x27;) + &#x27;&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;&#x27; +
+        &#x27;&lt;svg viewBox=&quot;0 0 24 24&quot; fill=&quot;currentColor&quot; width=&quot;22&quot; height=&quot;22&quot; aria-hidden=&quot;true&quot;&gt;&#x27; +
+          &#x27;&lt;path d=&quot;M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z&quot;/&gt;&#x27; +
+          &#x27;&lt;path d=&quot;M12 0C5.373 0 0 5.373 0 12c0 2.124.554 4.118 1.528 5.848L.057 23.5l5.797-1.522A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.014-1.373l-.36-.213-3.44.903.919-3.358-.235-.344A9.818 9.818 0 0 1 2.182 12c0-5.42 4.398-9.818 9.818-9.818 5.42 0 9.818 4.398 9.818 9.818 0 5.42-4.398 9.818-9.818 9.818z&quot;/&gt;&#x27; +
+        &#x27;&lt;/svg&gt;&#x27; +
+        &#x27;Pedir pelo WhatsApp&#x27; +
+      &#x27;&lt;/a&gt;&#x27; +
+      &#x27;&lt;p class=&quot;aurora-wa-note&quot;&gt;Entraremos em contato para confirmar entrega e pagamento.&lt;/p&gt;&#x27;;
+
+    // Insere logo após o form de produto
+    productForm.parentNode.insertBefore(container, productForm.nextSibling);
+
+    // Atualiza link quando troca o adicional
+    var select = document.getElementById(&#x27;aurora-extra-select&#x27;);
+    var link = document.getElementById(&#x27;aurora-wa-btn&#x27;);
+    if (select &amp;&amp; link) {
+      select.addEventListener(&#x27;change&#x27;, function () {
+        link.href = buildWaLink(productName, select.value);
+      });
+    }
+  }
+
+  if (document.readyState === &#x27;loading&#x27;) {
+    document.addEventListener(&#x27;DOMContentLoaded&#x27;, injectWaUI);
+  } else {
+    injectWaUI();
+  }
+})();
+</pre>
+</body>
+</html>

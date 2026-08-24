@@ -1,0 +1,1957 @@
+<!DOCTYPE html>
+<html class="js" lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Aurora Flores e Presentes – Floricultura em São Paulo</title>
+  <meta name="description" content="Aurora Flores e Presentes – Entrega de Buquês de Flores, Cestas de Café da Manhã e Presentes Especiais em toda a região de São Paulo. Flores frescas com cuidado e amor.">
+  <link rel="icon" type="image/webp" href="assets/logo.webp">
+
+  <!-- CSS -->
+  <link href="assets/base.css" rel="stylesheet" type="text/css" media="all">
+  <link href="assets/rancho-redesign.css" rel="stylesheet" type="text/css" media="all">
+
+  <!-- JS -->
+  <script src="assets/rancho-redesign.js" defer></script>
+  <script src="https://ranchodasflores.com/cdn/shop/t/11/assets/animations.js?v=88693664871331136111783300818" defer></script>
+
+  <!-- Theme CSS Variables & Fonts -->
+  <style data-shopify>
+      @font-face {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//ranchodasflores.com/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2") format("woff2"),
+       url("//ranchodasflores.com/cdn/fonts/poppins/poppins_n4.214741a72ff2596839fc9760ee7a770386cf16ca.woff") format("woff");
+}
+
+      @font-face {
+  font-family: Poppins;
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("//ranchodasflores.com/cdn/fonts/poppins/poppins_n7.56758dcf284489feb014a026f3727f2f20a54626.woff2") format("woff2"),
+       url("//ranchodasflores.com/cdn/fonts/poppins/poppins_n7.f34f55d9b3d3205d2cd6f64955ff4b36f0cfd8da.woff") format("woff");
+}
+
+      @font-face {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("//ranchodasflores.com/cdn/fonts/poppins/poppins_i4.846ad1e22474f856bd6b81ba4585a60799a9f5d2.woff2") format("woff2"),
+       url("//ranchodasflores.com/cdn/fonts/poppins/poppins_i4.56b43284e8b52fc64c1fd271f289a39e8477e9ec.woff") format("woff");
+}
+
+      @font-face {
+  font-family: Poppins;
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  src: url("//ranchodasflores.com/cdn/fonts/poppins/poppins_i7.42fd71da11e9d101e1e6c7932199f925f9eea42d.woff2") format("woff2"),
+       url("//ranchodasflores.com/cdn/fonts/poppins/poppins_i7.ec8499dbd7616004e21155106d13837fff4cf556.woff") format("woff");
+}
+
+      @font-face {
+  font-family: "Roboto Serif";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//ranchodasflores.com/cdn/fonts/roboto_serif/robotoserif_n4.bee57f9a0d5205d327e973304acdfc939db84b70.woff2") format("woff2"),
+       url("//ranchodasflores.com/cdn/fonts/roboto_serif/robotoserif_n4.842ff4bf5a533929f50224025574e31fee233cca.woff") format("woff");
+}
+
+
+      
+        :root,
+        .color-scheme-1 {
+          --color-background: 255,255,255;
+        
+          --gradient-background: #ffffff;
+        
+
+        
+
+        --color-foreground: 0,77,11;
+        --color-background-contrast: 191,191,191;
+        --color-shadow: 200,233,175;
+        --color-button: 6,96,19;
+        --color-button-text: 250,249,225;
+        --color-secondary-button: 255,255,255;
+        --color-secondary-button-text: 6,96,19;
+        --color-link: 6,96,19;
+        --color-badge-foreground: 0,77,11;
+        --color-badge-background: 255,255,255;
+        --color-badge-border: 0,77,11;
+        --payment-terms-background-color: rgb(255 255 255);
+      }
+      
+        
+        .color-scheme-2 {
+          --color-background: 134,8,8;
+        
+          --gradient-background: #860808;
+        
+
+        
+
+        --color-foreground: 255,255,255;
+        --color-background-contrast: 158,9,9;
+        --color-shadow: 200,233,175;
+        --color-button: 200,233,175;
+        --color-button-text: 6,96,19;
+        --color-secondary-button: 134,8,8;
+        --color-secondary-button-text: 6,96,19;
+        --color-link: 6,96,19;
+        --color-badge-foreground: 255,255,255;
+        --color-badge-background: 134,8,8;
+        --color-badge-border: 255,255,255;
+        --payment-terms-background-color: rgb(134 8 8);
+      }
+      
+        
+        .color-scheme-3 {
+          --color-background: 255,255,255;
+        
+          --gradient-background: #ffffff;
+        
+
+        
+
+        --color-foreground: 6,96,19;
+        --color-background-contrast: 191,191,191;
+        --color-shadow: 200,233,175;
+        --color-button: 242,239,221;
+        --color-button-text: 38,38,38;
+        --color-secondary-button: 255,255,255;
+        --color-secondary-button-text: 73,145,15;
+        --color-link: 73,145,15;
+        --color-badge-foreground: 6,96,19;
+        --color-badge-background: 255,255,255;
+        --color-badge-border: 6,96,19;
+        --payment-terms-background-color: rgb(255 255 255);
+      }
+      
+        
+        .color-scheme-4 {
+          --color-background: 255,255,255;
+        
+          --gradient-background: #ffffff;
+        
+
+        
+
+        --color-foreground: 219,70,70;
+        --color-background-contrast: 191,191,191;
+        --color-shadow: 6,96,19;
+        --color-button: 255,255,255;
+        --color-button-text: 73,145,15;
+        --color-secondary-button: 255,255,255;
+        --color-secondary-button-text: 11,139,29;
+        --color-link: 11,139,29;
+        --color-badge-foreground: 219,70,70;
+        --color-badge-background: 255,255,255;
+        --color-badge-border: 219,70,70;
+        --payment-terms-background-color: rgb(255 255 255);
+      }
+      
+        
+        .color-scheme-5 {
+          --color-background: 255,255,255;
+        
+          --gradient-background: #ffffff;
+        
+
+        
+
+        --color-foreground: 171,16,16;
+        --color-background-contrast: 191,191,191;
+        --color-shadow: 200,233,175;
+        --color-button: 255,255,255;
+        --color-button-text: 6,96,19;
+        --color-secondary-button: 255,255,255;
+        --color-secondary-button-text: 0,77,11;
+        --color-link: 0,77,11;
+        --color-badge-foreground: 171,16,16;
+        --color-badge-background: 255,255,255;
+        --color-badge-border: 171,16,16;
+        --payment-terms-background-color: rgb(255 255 255);
+      }
+      
+        
+        .color-scheme-4e9fa6a1-7c0f-4ea8-a87d-396429e5ff0d {
+          --color-background: 255,255,255;
+        
+          --gradient-background: #ffffff;
+        
+
+        
+
+        --color-foreground: 255,255,255;
+        --color-background-contrast: 191,191,191;
+        --color-shadow: 255,255,255;
+        --color-button: 255,255,255;
+        --color-button-text: 6,96,19;
+        --color-secondary-button: 255,255,255;
+        --color-secondary-button-text: 6,96,19;
+        --color-link: 6,96,19;
+        --color-badge-foreground: 255,255,255;
+        --color-badge-background: 255,255,255;
+        --color-badge-border: 255,255,255;
+        --payment-terms-background-color: rgb(255 255 255);
+      }
+      
+
+      body, .color-scheme-1, .color-scheme-2, .color-scheme-3, .color-scheme-4, .color-scheme-5, .color-scheme-4e9fa6a1-7c0f-4ea8-a87d-396429e5ff0d {
+        color: rgba(var(--color-foreground), 0.75);
+        background-color: rgb(var(--color-background));
+      }
+
+      :root {
+        --font-body-family: Poppins, sans-serif;
+        --font-body-style: normal;
+        --font-body-weight: 400;
+        --font-body-weight-bold: 700;
+
+        --font-heading-family: "Roboto Serif", serif;
+        --font-heading-style: normal;
+        --font-heading-weight: 400;
+
+        --font-body-scale: 1.0;
+        --font-heading-scale: 1.0;
+
+        --media-padding: px;
+        --media-border-opacity: 0.05;
+        --media-border-width: 1px;
+        --media-radius: 8px;
+        --media-shadow-opacity: 0.0;
+        --media-shadow-horizontal-offset: 0px;
+        --media-shadow-vertical-offset: 4px;
+        --media-shadow-blur-radius: 5px;
+        --media-shadow-visible: 0;
+
+        --page-width: 120rem;
+        --page-width-margin: 0rem;
+
+        --product-card-image-padding: 2.0rem;
+        --product-card-corner-radius: 2.0rem;
+        --product-card-text-alignment: left;
+        --product-card-border-width: 0.2rem;
+        --product-card-border-opacity: 0.05;
+        --product-card-shadow-opacity: 0.1;
+        --product-card-shadow-visible: 1;
+        --product-card-shadow-horizontal-offset: 0.4rem;
+        --product-card-shadow-vertical-offset: 0.4rem;
+        --product-card-shadow-blur-radius: 0.5rem;
+
+        --collection-card-image-padding: 0.0rem;
+        --collection-card-corner-radius: 2.0rem;
+        --collection-card-text-alignment: left;
+        --collection-card-border-width: 0.2rem;
+        --collection-card-border-opacity: 0.05;
+        --collection-card-shadow-opacity: 0.05;
+        --collection-card-shadow-visible: 1;
+        --collection-card-shadow-horizontal-offset: 0.4rem;
+        --collection-card-shadow-vertical-offset: 0.4rem;
+        --collection-card-shadow-blur-radius: 0.5rem;
+
+        --blog-card-image-padding: 0.0rem;
+        --blog-card-corner-radius: 0.8rem;
+        --blog-card-text-alignment: left;
+        --blog-card-border-width: 0.0rem;
+        --blog-card-border-opacity: 0.1;
+        --blog-card-shadow-opacity: 0.0;
+        --blog-card-shadow-visible: 0;
+        --blog-card-shadow-horizontal-offset: 0.0rem;
+        --blog-card-shadow-vertical-offset: 0.4rem;
+        --blog-card-shadow-blur-radius: 0.5rem;
+
+        --badge-corner-radius: 4.0rem;
+
+        --popup-border-width: 1px;
+        --popup-border-opacity: 0.1;
+        --popup-corner-radius: 8px;
+        --popup-shadow-opacity: 0.05;
+        --popup-shadow-horizontal-offset: 0px;
+        --popup-shadow-vertical-offset: 4px;
+        --popup-shadow-blur-radius: 5px;
+
+        --drawer-border-width: 1px;
+        --drawer-border-opacity: 0.1;
+        --drawer-shadow-opacity: 0.0;
+        --drawer-shadow-horizontal-offset: 0px;
+        --drawer-shadow-vertical-offset: 4px;
+        --drawer-shadow-blur-radius: 5px;
+
+        --spacing-sections-desktop: 20px;
+        --spacing-sections-mobile: 20px;
+
+        --grid-desktop-vertical-spacing: 16px;
+        --grid-desktop-horizontal-spacing: 16px;
+        --grid-mobile-vertical-spacing: 8px;
+        --grid-mobile-horizontal-spacing: 8px;
+
+        --text-boxes-border-opacity: 0.1;
+        --text-boxes-border-width: 0px;
+        --text-boxes-radius: 8px;
+        --text-boxes-shadow-opacity: 0.0;
+        --text-boxes-shadow-visible: 0;
+        --text-boxes-shadow-horizontal-offset: 0px;
+        --text-boxes-shadow-vertical-offset: 4px;
+        --text-boxes-shadow-blur-radius: 5px;
+
+        --buttons-radius: 6px;
+        --buttons-radius-outset: 7px;
+        --buttons-border-width: 1px;
+        --buttons-border-opacity: 1.0;
+        --buttons-shadow-opacity: 0.0;
+        --buttons-shadow-visible: 0;
+        --buttons-shadow-horizontal-offset: 0px;
+        --buttons-shadow-vertical-offset: 4px;
+        --buttons-shadow-blur-radius: 5px;
+        --buttons-border-offset: 0.3px;
+
+        --inputs-radius: 20px;
+        --inputs-border-width: 2px;
+        --inputs-border-opacity: 0.55;
+        --inputs-shadow-opacity: 0.05;
+        --inputs-shadow-horizontal-offset: 6px;
+        --inputs-margin-offset: 4px;
+        --inputs-shadow-vertical-offset: 4px;
+        --inputs-shadow-blur-radius: 5px;
+        --inputs-radius-outset: 22px;
+
+        --variant-pills-radius: 40px;
+        --variant-pills-border-width: 1px;
+        --variant-pills-border-opacity: 0.55;
+        --variant-pills-shadow-opacity: 0.0;
+        --variant-pills-shadow-horizontal-offset: 0px;
+        --variant-pills-shadow-vertical-offset: 4px;
+        --variant-pills-shadow-blur-radius: 5px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: inherit;
+      }
+
+      html {
+        box-sizing: border-box;
+        font-size: calc(var(--font-body-scale) * 62.5%);
+        height: 100%;
+      }
+
+      body {
+        display: grid;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-columns: 100%;
+        min-height: 100%;
+        margin: 0;
+        font-size: 1.5rem;
+        letter-spacing: 0.06rem;
+        line-height: calc(1 + 0.8 / var(--font-body-scale));
+        font-family: var(--font-body-family);
+        font-style: var(--font-body-style);
+        font-weight: var(--font-body-weight);
+      }
+
+      @media screen and (min-width: 750px) {
+        body {
+          font-size: 1.6rem;
+        }
+      }
+    </style>
+
+  <style>
+    shopify-accelerated-checkout-cart,
+    shopify-accelerated-checkout { display: none !important; }
+    .skip-to-content-link { display: none; }
+    cart-drawer, cart-notification { display: none !important; }
+  </style>
+<script src="/assets/wa-order.js" defer></script>
+</head>
+<body class="gradient animate--hover-default">
+
+<!-- BEGIN sections: header-group -->
+<div id="shopify-section-sections--28115794231661__rancho_announcement_bar_VNzggH" class="shopify-section shopify-section-group-header-group"><div class="rf-scope">
+  <div class="rf-announce">
+    <span class="rf-announce__track">🌸 Envios em até 90 minutos em São Paulo &nbsp;·&nbsp; 
+🌹 Flores frescas selecionadas diariamente &nbsp;·&nbsp; 
+💚 Atendimento via WhatsApp 24h &nbsp;·&nbsp; 
+🎁 Entregamos em toda a região de SP
+&nbsp;·&nbsp;🌸 Envios em até 90 minutos em São Paulo &nbsp;·&nbsp; 
+🌹 Flores frescas selecionadas diariamente &nbsp;·&nbsp; 
+💚 Atendimento via WhatsApp 24h &nbsp;·&nbsp; 
+🎁 Entregamos em toda a região de SP
+</span>
+  </div>
+</div>
+
+
+</div><div id="shopify-section-sections--28115794231661__rancho_header_LQDmC3" class="shopify-section shopify-section-group-header-group"><div class="rf-scope">
+  <header class="rf-header" data-rf-header>
+    <div class="rf-container rf-header__inner">
+
+      <a href="/" class="rf-logo" style="display:flex;align-items:center;text-decoration:none;">
+        <img src="assets/logo.webp" alt="Aurora Flores e Presentes" style="height:72px;width:auto;display:block;">
+      </a>
+
+      <nav class="rf-nav"><div class="rf-nav__item">
+              <a href="/" class="rf-nav__link">
+                Início
+</a></div><div class="rf-nav__item">
+              <a href="/collections" class="rf-nav__link">
+                Escolha seu Buquê
+<svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+</a><div class="rf-nav__dropdown">
+                  <div class="rf-nav__dropdown-inner"><a href="/collections/buques-de-rosas">Buquês Com Rosas</a><a href="/collections/buques-com-girassol">Buquês Com Girassóis</a><a href="/collections/buques-de-lirios">Buquês Com Lírios</a><a href="/collections/buques-e-arranjos">Gérberas, Astromélias e Tulipas</a><a href="/collections/presentes-com-docura">Buquês Com Chocolates</a><a href="/collections/buques-com-pelucias">Buquês com Pelúcias </a><a href="/collections/buques-azuis">Buquês com Detalhes Azuis</a><a href="/collections/buque-com-detalhes-lilas">Buquês com Detalhes lilás</a><a href="/collections/orquideas">Orquídeas</a></div>
+                </div></div><div class="rf-nav__item">
+              <a href="https://ranchodasflores.com/collections/cestas-e-presentes" class="rf-nav__link">
+                Cestas e Presentes
+</a></div><div class="rf-nav__item">
+              <a href="https://ranchodasflores.com/collections/cestas-de-cafe" class="rf-nav__link">
+                Cestas de Café da Manhã
+</a></div><div class="rf-nav__item">
+              <a href="/collections/canecas-romanticas" class="rf-nav__link">
+                Canecas Personalizadas
+<svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+</a><div class="rf-nav__dropdown">
+                  <div class="rf-nav__dropdown-inner"><a href="/collections/colecao-amizade">Coleção Amizade</a><a href="/collections/colecao-de-aniversario">Coleção de Aniversário </a><a href="/collections/colecao-de-caneca-familia">Coleção Família</a><a href="/collections/canecas-divertidas-humor-do-dia">Coleção Frases Divertidas</a><a href="/collections/colecao-profissao">Coleção Profissões</a><a href="/collections/canecas-romanticas">Coleção Canecas Romanticas</a></div>
+                </div></div><div class="rf-nav__item">
+              <a href="/pages/contato-de-floricultura" class="rf-nav__link">
+                Entrar em contato
+</a></div></nav>
+
+      <div class="rf-actions">
+        <a href="/search" class="rf-icon-btn"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+</a>
+        <a href="/account" class="rf-icon-btn"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+</a>
+        <button class="rf-freight-btn" data-rf-freight-open aria-label="Calcular frete">
+            <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+ <span>Calcular frete</span>
+          </button><a href="https://wa.me/5511952891465?text=Ol%C3%A1%21+Gostaria+de+fazer+um+pedido." target="_blank" rel="noopener" class="rf-wa-btn rf-wa-btn--icon-only" aria-label="WhatsApp">
+          <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+
+        </a>
+        <button class="rf-burger" data-rf-burger aria-label="Menu"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+</button>
+      </div>
+    </div>
+
+    <div class="rf-mobile-drawer" data-rf-drawer><a href="/" style="display:flex;justify-content:center;padding:16px 0 8px;border-bottom:1px solid rgba(255,255,255,0.1);margin-bottom:8px;"><img src="assets/logo.webp" alt="Aurora Flores e Presentes" style="height:80px;width:auto;"></a><a href="/" class="rf-mobile-drawer__link">Início</a><div class="rf-mobile-drawer__item" data-rf-mobile-submenu>
+          <button class="rf-mobile-drawer__link rf-mobile-drawer__toggle" data-rf-mobile-submenu-toggle type="button">
+            <span>Escolha seu Buquê</span>
+            <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+
+          </button>
+          <div class="rf-mobile-drawer__submenu" data-rf-mobile-submenu-panel><a href="/collections/buques-de-rosas" class="rf-mobile-drawer__sublink">Buquês Com Rosas</a><a href="/collections/buques-com-girassol" class="rf-mobile-drawer__sublink">Buquês Com Girassóis</a><a href="/collections/buques-de-lirios" class="rf-mobile-drawer__sublink">Buquês Com Lírios</a><a href="/collections/buques-e-arranjos" class="rf-mobile-drawer__sublink">Gérberas, Astromélias e Tulipas</a><a href="/collections/presentes-com-docura" class="rf-mobile-drawer__sublink">Buquês Com Chocolates</a><a href="/collections/buques-com-pelucias" class="rf-mobile-drawer__sublink">Buquês com Pelúcias </a><a href="/collections/buques-azuis" class="rf-mobile-drawer__sublink">Buquês com Detalhes Azuis</a><a href="/collections/buque-com-detalhes-lilas" class="rf-mobile-drawer__sublink">Buquês com Detalhes lilás</a><a href="/collections/orquideas" class="rf-mobile-drawer__sublink">Orquídeas</a></div>
+        </div><a href="https://ranchodasflores.com/collections/cestas-e-presentes" class="rf-mobile-drawer__link">Cestas e Presentes</a><a href="https://ranchodasflores.com/collections/cestas-de-cafe" class="rf-mobile-drawer__link">Cestas de Café da Manhã</a><div class="rf-mobile-drawer__item" data-rf-mobile-submenu>
+          <button class="rf-mobile-drawer__link rf-mobile-drawer__toggle" data-rf-mobile-submenu-toggle type="button">
+            <span>Canecas Personalizadas</span>
+            <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+
+          </button>
+          <div class="rf-mobile-drawer__submenu" data-rf-mobile-submenu-panel><a href="/collections/colecao-amizade" class="rf-mobile-drawer__sublink">Coleção Amizade</a><a href="/collections/colecao-de-aniversario" class="rf-mobile-drawer__sublink">Coleção de Aniversário </a><a href="/collections/colecao-de-caneca-familia" class="rf-mobile-drawer__sublink">Coleção Família</a><a href="/collections/canecas-divertidas-humor-do-dia" class="rf-mobile-drawer__sublink">Coleção Frases Divertidas</a><a href="/collections/colecao-profissao" class="rf-mobile-drawer__sublink">Coleção Profissões</a><a href="/collections/canecas-romanticas" class="rf-mobile-drawer__sublink">Coleção Canecas Romanticas</a></div>
+        </div><a href="/pages/contato-de-floricultura" class="rf-mobile-drawer__link">Entrar em contato</a><button class="rf-mobile-drawer__link" data-rf-freight-open style="display:flex;align-items:center;gap:8px;width:100%;">
+      <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+ Calcular frete
+    </button><a href="https://wa.me/5511952891465?text=Ol%C3%A1%21+Gostaria+de+fazer+um+pedido." target="_blank" rel="noopener" class="rf-mobile-drawer__cta">
+    <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+  </a>
+</div>
+  </header><div class="rf-freight-overlay" data-rf-freight-overlay data-dummy-variant-id="53543900971373">
+  <div class="rf-freight-modal" role="dialog" aria-modal="true">
+
+    <button class="rf-freight-modal__close" data-rf-freight-close aria-label="Fechar">
+      <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18"/><path d="M6 6l12 12"/></svg>
+
+    </button>
+
+    <div data-rf-freight-step="cep">
+      <h3 class="rf-freight-modal__title">Digite o CEP para calcular o frete</h3>
+      <div class="rf-freight-modal__cep-row">
+        <input type="text" inputmode="numeric" maxlength="9" placeholder="00000-000" class="rf-freight-modal__input" data-rf-freight-cep-input>
+        <button class="rf-btn rf-btn-crimson" data-rf-freight-consult>Consultar</button>
+      </div>
+      <a href="https://buscacepinter.correios.com.br/app/endereco/index.php" target="_blank" rel="noopener" class="rf-freight-modal__link">Não sei o CEP</a>
+      <p class="rf-freight-modal__error" data-rf-freight-error hidden></p>
+    </div>
+
+    <div data-rf-freight-step="loading" hidden>
+      <p class="rf-freight-modal__loading">Calculando o frete…</p>
+    </div>
+
+    <div data-rf-freight-step="result" hidden>
+      <h3 class="rf-freight-modal__title">Opções de entrega</h3>
+      <div class="rf-freight-modal__rates" data-rf-freight-rates></div>
+      <button class="rf-freight-modal__link" data-rf-freight-back style="display:block;margin-top:16px;background:none;border:none;cursor:pointer;">← Tentar outro CEP</button>
+    </div>
+
+  </div>
+</div>
+</div>
+
+
+</div>
+<!-- END sections: header-group -->
+
+<main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+      <section id="shopify-section-template--28115797311853__rancho_popup_Jp4PVy" class="shopify-section rf-popup-section"><div
+  id="rfwp-template--28115797311853__rancho_popup_Jp4PVy"
+  class="rfwp"
+  data-rf-popup
+  data-delay="2000"
+  data-frequency-days="0"
+  data-wa-number="5511952891465"
+>
+  <div class="rfwp-backdrop"></div>
+
+  <div class="rfwp-modal">
+    <button type="button" class="rfwp-close" data-rf-popup-close aria-label="Fechar">&times;</button><div class="rfwp-body"><p class="rfwp-eyebrow">Lista VIP</p><h2 class="rfwp-title">Receba ofertas<br>exclusivas</h2>
+      <p class="rfwp-desc">Preencha e ganhe 10% de desconto na primeira compra. Faça seu Pedido Hoje Mesmo!</p>
+
+      <div data-rf-popup-form>
+        <input
+          type="text"
+          class="rfwp-input"
+          placeholder="Seu nome"
+          data-rf-popup-name
+        >
+        <input
+          type="tel"
+          inputmode="numeric"
+          class="rfwp-input"
+          placeholder="Seu WhatsApp com DDD"
+          data-rf-popup-phone
+          required
+        >
+        <button type="button" class="rfwp-submit" data-rf-popup-submit>Quero 10% off</button>
+      </div>
+
+      <p class="rfwp-error" data-rf-popup-error hidden></p>
+
+      <div class="rfwp-success" data-rf-popup-success hidden>
+        🌸 Perfeito! Aqui está seu cupom de 10% de boas-vindas:
+        <div class="rfwp-code">BEMVINDO10</div>
+      </div>
+
+      <p class="rfwp-fine">Sem spam. Cancele quando quiser.</p>
+    </div>
+  </div>
+</div>
+
+<style>
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 99999 !important;
+    display: none !important;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy.is-open {
+    display: flex !important;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(20, 20, 20, 0.55);
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-modal {
+    position: relative;
+    background: #fff;
+    max-width: 480px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 14px;
+    text-align: center;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    color: #888;
+    z-index: 1;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-image {
+    width: 100%;
+    display: block;
+    max-height: 200px;
+    object-fit: cover;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-body {
+    padding: 28px 26px 24px;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-eyebrow {
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 12px;
+    color: #8a1c2c;
+    margin: 0 0 8px;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-title {
+    margin: 0 0 10px;
+    font-size: 26px;
+    line-height: 1.2;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-desc {
+    margin: 0 0 20px;
+    color: #555;
+    font-size: 15px;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-input {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-submit {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 6px;
+    background: #8a1c2c;
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-submit:hover {
+    background: #6f1522;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-error {
+    color: #b3261e;
+    font-size: 13px;
+    margin: 10px 0 0;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-success {
+    margin-top: 16px;
+    font-size: 15px;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-code {
+    margin-top: 8px;
+    display: inline-block;
+    padding: 8px 18px;
+    border: 1px dashed #8a1c2c;
+    border-radius: 8px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+  #rfwp-template--28115797311853__rancho_popup_Jp4PVy .rfwp-fine {
+    font-size: 12px;
+    color: #999;
+    margin: 14px 0 0;
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    // Move o popup para o final do <body>, fora de qualquer wrapper
+    // (.rf-scope etc.) que possa limitar o position:fixed à seção
+    // em vez da tela inteira.
+    var el = document.getElementById('rfwp-template--28115797311853__rancho_popup_Jp4PVy');
+    if (el && el.parentElement !== document.body) {
+      document.body.appendChild(el);
+    }
+  });
+</script>
+
+
+</section><div id="shopify-section-template--28115797311853__rancho_hero_Yd8rym" class="shopify-section"><div class="rf-scope">
+  <section class="rf-hero">
+    <div class="rf-hero__blob-a"></div>
+    <div class="rf-hero__blob-b"></div>
+
+    <div class="rf-container">
+      <div class="rf-hero__grid">
+        <div class="rf-hero__copy"><div class="rf-hero__badge">
+              <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h13v13H1z"/><path d="M14 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg>
+ Entrega em até 90 min em SP
+            </div><h1 class="rf-hero__title rf-font-display">Flores que <em>falam</em><br>pelo coração</h1>
+          <p class="rf-hero__desc">Buquês premium, arranjos exclusivos e presentes especiais entregues com cuidado e amor em toda a região de São Paulo.</p>
+
+          <div class="rf-hero__ctas"><a href="/collections" class="rf-btn rf-btn-crimson">
+                Explorar Coleções <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="M13 5l7 7-7 7"/></svg>
+
+              </a><a href="https://wa.me/5511952891465" target="_blank" rel="noopener" class="rf-btn rf-btn-outline-green">
+                <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Pedir no WhatsApp
+              </a></div>
+
+          <div class="rf-hero__stats"><div>
+                <div class="rf-hero__stat-num rf-font-display">5.000+</div>
+                <div class="rf-hero__stat-label">Clientes felizes</div>
+              </div>
+              <div class="rf-hero__stat-div"></div><div>
+                <div class="rf-hero__stat-num rf-font-display">5 anos</div>
+                <div class="rf-hero__stat-label">De experiência</div>
+              </div>
+              <div class="rf-hero__stat-div"></div><div style="display:flex;align-items:baseline;gap:4px;">
+                <span class="rf-hero__stat-num rf-font-display">5</span>
+                <span class="rf-hero__stat-star">★</span>
+                <span class="rf-hero__stat-of5">/ 5</span>
+              </div></div>
+        </div>
+
+        <div class="rf-hero__visual">
+          <div class="rf-hero__visual-inner">
+            <div class="rf-hero__card"><img src="https://ranchodasflores.com/cdn/shop/files/IMG_1650.png?v=1784730883&width=880" alt="Flores que"></div><div class="rf-hero__float-product">
+                <div class="rf-hero__float-eyebrow">Mais Vendido</div>
+                <div class="rf-hero__float-name">Buquês com Rosas Vermelhas</div>
+                <div class="rf-hero__float-price"></div></div><div class="rf-hero__float-delivery">
+                <div class="rf-hero__float-delivery-num rf-font-display">90</div>
+                <div class="rf-hero__float-delivery-unit">min</div>
+                <div class="rf-hero__float-delivery-city">São Paulo</div>
+              </div><div class="rf-hero__float-mini">
+                <img src="https://ranchodasflores.com/cdn/shop/files/buqueCamila.jpg?v=1779457811&width=160" alt="">
+              </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+</div><div id="shopify-section-template--28115797311853__rancho_trust_bar_x3xgJx" class="shopify-section"><div class="rf-scope">
+  <div class="rf-trust">
+    <div class="rf-container">
+      <div class="rf-trust__grid"><div class="rf-trust__item">
+            <div class="rf-trust__icon">
+              <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h13v13H1z"/><path d="M14 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg>
+
+            </div>
+            <div>
+              <div class="rf-trust__title">Entrega Expressa</div>
+              <div class="rf-trust__desc">Em até 90 min em São Paulo</div>
+            </div>
+          </div><div class="rf-trust__item">
+            <div class="rf-trust__icon">
+              <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+
+            </div>
+            <div>
+              <div class="rf-trust__title">Agendamento Fácil</div>
+              <div class="rf-trust__desc">Escolha dia e horário ideais</div>
+            </div>
+          </div><div class="rf-trust__item">
+            <div class="rf-trust__icon">
+              <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 4 13c0-7 8-11 15-11 0 7-4 15-11 15z"/><path d="M4 13c4 0 8-3 11-7"/></svg>
+
+            </div>
+            <div>
+              <div class="rf-trust__title">Flores Frescas</div>
+              <div class="rf-trust__desc">Selecionadas diariamente</div>
+            </div>
+          </div><div class="rf-trust__item">
+            <div class="rf-trust__icon">
+              <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+
+            </div>
+            <div>
+              <div class="rf-trust__title">Suporte no WhatsApp</div>
+              <div class="rf-trust__desc">Atendimento imediato</div>
+            </div>
+          </div></div>
+    </div>
+  </div>
+</div>
+
+
+</div><div id="shopify-section-template--28115797311853__rancho_collections_RNJmYc" class="shopify-section"><div class="rf-scope">
+  <section class="rf-section rf-section-white">
+    <div class="rf-container">
+      <div class="rf-heading-row">
+        <div><p class="rf-eyebrow">Catálogo</p><h2 class="rf-h2 rf-font-display">Compre por<br>Coleções</h2>
+        </div></div>
+
+      <div class="rf-collections"><a href="/collections/buques-de-rosas" class="rf-collections__tile rf-collections__tile--main"><img src="https://ranchodasflores.com/cdn/shop/files/BuqueLuiza.jpg?v=1779459618&width=900" alt="Buquês de Rosas"><div class="rf-collections__scrim"></div>
+            <div class="rf-collections__hover-scrim"></div>
+            <div class="rf-collections__body">
+              <p class="rf-collections__count">40 produtos</p>
+              <h3 class="rf-collections__name rf-font-display">Buquês de Rosas</h3><div class="rf-collections__explore">Explorar <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="M13 5l7 7-7 7"/></svg>
+</div></div>
+          </a><a href="/collections/buques-com-girassol" class="rf-collections__tile"><img src="https://ranchodasflores.com/cdn/shop/files/BuqueAurora.heic?v=1773938005&width=900" alt="Buquês Com Girassóis"><div class="rf-collections__scrim"></div>
+            <div class="rf-collections__hover-scrim"></div>
+            <div class="rf-collections__body">
+              <p class="rf-collections__count">27 produtos</p>
+              <h3 class="rf-collections__name rf-font-display">Girassóis</h3></div>
+          </a><a href="/collections/presentes-com-docura" class="rf-collections__tile"><img src="https://ranchodasflores.com/cdn/shop/files/BuqueScarlett_PandaG.jpg?v=1776390051&width=900" alt="Buquês Com Chocolates"><div class="rf-collections__scrim"></div>
+            <div class="rf-collections__hover-scrim"></div>
+            <div class="rf-collections__body">
+              <p class="rf-collections__count">16 produtos</p>
+              <h3 class="rf-collections__name rf-font-display">Românticos</h3></div>
+          </a><a href="/collections/cestas-e-presentes" class="rf-collections__tile"><img src="https://ranchodasflores.com/cdn/shop/files/CestaLuzia_1.jpg?v=1781055973&width=900" alt="Cestas e Presentes"><div class="rf-collections__scrim"></div>
+            <div class="rf-collections__hover-scrim"></div>
+            <div class="rf-collections__body">
+              <p class="rf-collections__count">21 produtos</p>
+              <h3 class="rf-collections__name rf-font-display">Cestas & Presentes</h3></div>
+          </a><a href="/collections/buques-de-lirios" class="rf-collections__tile"><img src="https://ranchodasflores.com/cdn/shop/files/BuqueFllora.jpg?v=1781055206&width=900" alt="Buquês Com Lírios"><div class="rf-collections__scrim"></div>
+            <div class="rf-collections__hover-scrim"></div>
+            <div class="rf-collections__body">
+              <p class="rf-collections__count">20 produtos</p>
+              <h3 class="rf-collections__name rf-font-display">Lírios & Orquídeas</h3></div>
+          </a></div>
+    </div>
+  </section>
+</div>
+
+
+</div><div id="shopify-section-template--28115797311853__rancho_featured_products_yJUGCQ" class="shopify-section"><div class="rf-scope">
+  <section class="rf-section rf-section-tinted">
+    <div class="rf-container">
+      <div class="rf-center" style="margin-bottom:40px;"><p class="rf-eyebrow">Nosso Catálogo</p><h2 class="rf-h2 rf-font-display" style="margin-bottom:12px;">Buquês & Arranjos Especiais</h2><p class="rf-lede">Cada peça é preparada com flores frescas, com carinho e dedicação para tornar seu presente inesquecível.</p></div><div class="rf-cats"><button class="rf-cat-pill is-active" data-rf-cat-pill="cat-1">Arranjos</button><button class="rf-cat-pill" data-rf-cat-pill="cat-2">Buquês</button><button class="rf-cat-pill" data-rf-cat-pill="cat-3">Canecas</button><button class="rf-cat-pill" data-rf-cat-pill="cat-4">Cestas de Café</button><button class="rf-cat-pill" data-rf-cat-pill="cat-5">Cestas Românticas</button></div><div class="rf-products"><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-1">
+              <div class="rf-card__media">
+                <a href="/products/encanto-de-girassol" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/WhatsApp_Image_2025-08-12_at_14.14.47.jpg?v=1761356217&width=500" alt="Buquê Encanto de Girassol"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/WhatsApp_Image_2025-08-12_at_14.14.47.jpg?v=1761356217&width=500" alt="Buquê Encanto de Girassol"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/encanto-de-girassol'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê Encanto de Girassol</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 89,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+Encanto+de+Girassol" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-1">
+              <div class="rf-card__media">
+                <a href="/products/buque-amarilis" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/F9E44AB6-E4FC-4E96-8E23-9BCF4DC07D0D.jpg?v=1765386163&width=500" alt="Buquê Amarilis"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/F9E44AB6-E4FC-4E96-8E23-9BCF4DC07D0D.jpg?v=1765386163&width=500" alt="Buquê Amarilis"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/buque-amarilis'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê Amarilis</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 219,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+Amarilis" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-1">
+              <div class="rf-card__media">
+                <a href="/products/buque-isadora" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/isadora.jpg?v=1761356277&width=500" alt="Buquê Isadora"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/isadora.jpg?v=1761356277&width=500" alt="Buquê Isadora"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/buque-isadora'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê Isadora</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 199,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+Isadora" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-1">
+              <div class="rf-card__media">
+                <a href="/products/buque-ariel-barra-milka" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/BuqueAriel_Milka_1.jpg?v=1781054563&width=500" alt="Buquê Ariel + Barra Milka"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/Buque_Ariel_Milka.jpg?v=1781054578&width=500" alt="Buquê Ariel + Barra Milka"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/buque-ariel-barra-milka'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê Ariel + Barra Milka</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 119,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+Ariel+%2B+Barra+Milka" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-1">
+              <div class="rf-card__media">
+                <a href="/products/buque-lavinia" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/BuqueLavinia.heic?v=1773940277&width=500" alt="Buquê Lavinia"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/BuqueLavinia.heic?v=1773940277&width=500" alt="Buquê Lavinia"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/buque-lavinia'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê Lavinia</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 219,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+Lavinia" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-1">
+              <div class="rf-card__media">
+                <a href="/products/buque-rapunzel" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/rn-image_picker_lib_temp_7940ce8b-13cc-4c04-a6fc-bfa3336d11a8.jpg?v=1778771788&width=500" alt="Buquê Rapunzel"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/rn-image_picker_lib_temp_7940ce8b-13cc-4c04-a6fc-bfa3336d11a8.jpg?v=1778771788&width=500" alt="Buquê Rapunzel"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/buque-rapunzel'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê Rapunzel</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 239,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+Rapunzel" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-2">
+              <div class="rf-card__media">
+                <a href="/products/buque-diana-barra-milka" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/BuqueDiana_Milka_1.jpg?v=1781054272&width=500" alt="Buquê Diana + Barra Milka"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/Buque_Diana_Milka.jpg?v=1781054298&width=500" alt="Buquê Diana + Barra Milka"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/buque-diana-barra-milka'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê Diana + Barra Milka</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 119,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+Diana+%2B+Barra+Milka" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-2">
+              <div class="rf-card__media">
+                <a href="/products/buque-ariel-barra-milka" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/BuqueAriel_Milka_1.jpg?v=1781054563&width=500" alt="Buquê Ariel + Barra Milka"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/Buque_Ariel_Milka.jpg?v=1781054578&width=500" alt="Buquê Ariel + Barra Milka"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/buque-ariel-barra-milka'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê Ariel + Barra Milka</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 119,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+Ariel+%2B+Barra+Milka" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-2">
+              <div class="rf-card__media">
+                <a href="/products/buque-carinho-doce" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/BuqueCarinhoDoce_1.jpg?v=1773935969&width=500" alt="Buquê Carinho Doce"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/BuqueCarinhoDoce_1.jpg?v=1773935969&width=500" alt="Buquê Carinho Doce"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/buque-carinho-doce'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê Carinho Doce</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 159,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+Carinho+Doce" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-2">
+              <div class="rf-card__media">
+                <a href="/products/buque-alegra" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/Buque_Allegra.heic?v=1773937700&width=500" alt="Buquê Allegra"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/Buque_Allegra.heic?v=1773937700&width=500" alt="Buquê Allegra"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/buque-alegra'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê Allegra</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 199,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+Allegra" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-2">
+              <div class="rf-card__media">
+                <a href="/products/buque-doce-amor" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/Buqu_de_Rosas_Vermelhas_com_Ferreiro_Roch_-_Rancho_das_Plantas_Floricultura_Flores_e_Presente.jpg?v=1761356255&width=500" alt="Buquê De 6 Rosas com Ferrero Rocher"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/Buqu_de_Rosas_Vermelhas_com_Ferreiro_Roch_-_Rancho_das_Plantas_Floricultura_Flores_e_Presente.jpg?v=1761356255&width=500" alt="Buquê De 6 Rosas com Ferrero Rocher"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/buque-doce-amor'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê De 6 Rosas com Ferrero Rocher</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 219,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+De+6+Rosas+com+Ferrero+Rocher" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-2">
+              <div class="rf-card__media">
+                <a href="/products/buque-carinho-dourado" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/Buque_Carinho_Dourado_1a.jpg?v=1761356291&width=500" alt="Buquê Carinho Dourado"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/Buque_Carinho_Dourado_1a.jpg?v=1761356291&width=500" alt="Buquê Carinho Dourado"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/buque-carinho-dourado'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê Carinho Dourado</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 229,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+Carinho+Dourado" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-2">
+              <div class="rf-card__media">
+                <a href="/products/buque-sophia" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/BuqueSophia.jpg?v=1779457136&width=500" alt="Buquê Sophia"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/BuqueSophia.jpg?v=1779457136&width=500" alt="Buquê Sophia"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/buque-sophia'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê Sophia</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 229,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+Sophia" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-2">
+              <div class="rf-card__media">
+                <a href="/products/buque-de-12-rosas-barra-lacta" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/buquede12Rosas_BarraLacta.jpg?v=1781054826&width=500" alt="Buquê de 12 Rosas + Barra Lacta"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/buque_de_12_Rosas_Barra_Lacta.jpg?v=1781054858&width=500" alt="Buquê de 12 Rosas + Barra Lacta"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/buque-de-12-rosas-barra-lacta'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê de 12 Rosas + Barra Lacta</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 229,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+de+12+Rosas+%2B+Barra+Lacta" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-3">
+              <div class="rf-card__media">
+                <a href="/products/canecas-romanticas-meu-mascote" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/1_c524ce8d-6d43-48f2-8990-17f49c55495a.png?v=1779117097&width=500" alt="Canecas Românticas &quot;Meu mascote&quot;"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/2_3f7dd78b-17a6-4c14-a0be-9e93f370938f.png?v=1779117117&width=500" alt="Canecas Românticas &quot;Meu mascote&quot;"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/canecas-romanticas-meu-mascote'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Canecas Românticas "Meu mascote"</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 49,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Canecas+Rom%C3%A2nticas+%22Meu+mascote%22" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-3">
+              <div class="rf-card__media">
+                <a href="/products/canecas-personalizadas-netflix" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/0001_cbab0341-77bc-4d36-8d0f-dc89f3d5231c.jpg?v=1779118006&width=500" alt="Canecas Personalizadas &quot;Netflix&quot;"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/0002.jpg?v=1779118017&width=500" alt="Canecas Personalizadas &quot;Netflix&quot;"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/canecas-personalizadas-netflix'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Canecas Personalizadas "Netflix"</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 49,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Canecas+Personalizadas+%22Netflix%22" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-3">
+              <div class="rf-card__media">
+                <a href="/products/canecas-personalizadas-frases-romanticas" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/5_1_b289a9f7-cbce-4078-9f3e-23b2e84cb9a6.png?v=1779117406&width=500" alt="Canecas Personalizadas &quot;Frases Românticas&quot;"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/6_b899dc68-890f-4c98-bd6e-5251bfa1e7c8.png?v=1779117418&width=500" alt="Canecas Personalizadas &quot;Frases Românticas&quot;"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/canecas-personalizadas-frases-romanticas'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Canecas Personalizadas "Frases Românticas"</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 49,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Canecas+Personalizadas+%22Frases+Rom%C3%A2nticas%22" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-3">
+              <div class="rf-card__media">
+                <a href="/products/caneca-personalizada-stitch" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/9.jpg?v=1778866408&width=500" alt="Caneca Personalizada | Stitch"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/1_1.jpg?v=1778866587&width=500" alt="Caneca Personalizada | Stitch"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/caneca-personalizada-stitch'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Caneca Personalizada | Stitch</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 49,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Caneca+Personalizada+%7C+Stitch" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-3">
+              <div class="rf-card__media">
+                <a href="/products/caneca-do-amor-frente-e-verso" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/Stitch_-_Azul.png?v=1778854173&width=500" alt="Caneca do Amor Personalizada | Frente e Verso"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/Stitch_-_Rosa.png?v=1778854219&width=500" alt="Caneca do Amor Personalizada | Frente e Verso"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/caneca-do-amor-frente-e-verso'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Caneca do Amor Personalizada | Frente e Verso</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 49,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Caneca+do+Amor+Personalizada+%7C+Frente+e+Verso" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-4">
+              <div class="rf-card__media">
+                <a href="/products/cesta-de-cafe-renata" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/CestaRenata.jpg?v=1781055652&width=500" alt="Cesta de Café Renata"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/CestaRenata.jpg?v=1781055652&width=500" alt="Cesta de Café Renata"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/cesta-de-cafe-renata'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Cesta de Café Renata</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 219,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Cesta+de+Caf%C3%A9+Renata" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-4">
+              <div class="rf-card__media">
+                <a href="/products/cesta-luzia-frutas-e-flores" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/CestaLuzia_1.jpg?v=1781055973&width=500" alt="Cesta Luzia - Frutas e Flores"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/CestaLuzia_1.jpg?v=1781055973&width=500" alt="Cesta Luzia - Frutas e Flores"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/cesta-luzia-frutas-e-flores'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Cesta Luzia - Frutas e Flores</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 159,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Cesta+Luzia+-+Frutas+e+Flores" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-4">
+              <div class="rf-card__media">
+                <a href="/products/cesta-de-cafe-laura" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/cestadecafeLaura.jpg?v=1781055429&width=500" alt="Cesta de Café Laura"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/cestadecafeLaura.jpg?v=1781055429&width=500" alt="Cesta de Café Laura"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/cesta-de-cafe-laura'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Cesta de Café Laura</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 259,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Cesta+de+Caf%C3%A9+Laura" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-4">
+              <div class="rf-card__media">
+                <a href="/products/cesta-de-cafe-fabiana" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/Cesta_de_Cafe_Fabiana.heic?v=1773948300&width=500" alt="Cesta de café Fabiana"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/Cesta_de_Cafe_Fabiana.heic?v=1773948300&width=500" alt="Cesta de café Fabiana"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/cesta-de-cafe-fabiana'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Cesta de café Fabiana</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 299,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Cesta+de+caf%C3%A9+Fabiana" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-4">
+              <div class="rf-card__media">
+                <a href="/products/cesta-de-cafe-rosi" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/CestadeCafeRosi.heic?v=1773948045&width=500" alt="Cesta de Café Rosi"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/CestadeCafeRosi.heic?v=1773948045&width=500" alt="Cesta de Café Rosi"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/cesta-de-cafe-rosi'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Cesta de Café Rosi</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 259,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Cesta+de+Caf%C3%A9+Rosi" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-4">
+              <div class="rf-card__media">
+                <a href="/products/cesta-de-cafe-daniela" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/CestadeCafeDaniela_fcb1755d-d599-4251-b49b-41d9cf51648f.heic?v=1773948151&width=500" alt="Cesta de Café Daniela"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/CestadeCafeDaniela_fcb1755d-d599-4251-b49b-41d9cf51648f.heic?v=1773948151&width=500" alt="Cesta de Café Daniela"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/cesta-de-cafe-daniela'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Cesta de Café Daniela</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 259,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Cesta+de+Caf%C3%A9+Daniela" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-5">
+              <div class="rf-card__media">
+                <a href="/products/cesta-girassois-rosas-3-encantos" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/CestaGirassois_Rosas_3Encantos.jpg?v=1768386572&width=500" alt="Cesta Girassóis &amp; Rosas - 3 Encantos"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/Cesta_Girassois_Rosas_3_Encantos.jpg?v=1768386630&width=500" alt="Cesta Girassóis &amp; Rosas - 3 Encantos"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/cesta-girassois-rosas-3-encantos'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Cesta Girassóis & Rosas - 3 Encantos</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 199,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Cesta+Girass%C3%B3is+%26+Rosas+-+3+Encantos" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-5">
+              <div class="rf-card__media">
+                <a href="/products/vasinho-de-regador-com-arranjo-floral" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/WhatsAppImage2025-07-29at18.15.22.jpg?v=1761356350&width=500" alt="Vasinho de Regador com Arranjo Floral."><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/WhatsAppImage2025-07-29at18.15.22.jpg?v=1761356350&width=500" alt="Vasinho de Regador com Arranjo Floral."></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/vasinho-de-regador-com-arranjo-floral'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Vasinho de Regador com Arranjo Floral.</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 115,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Vasinho+de+Regador+com+Arranjo+Floral." target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-5">
+              <div class="rf-card__media">
+                <a href="/products/cesta-paixao-e-docura" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/CestaPaixaoeDocura.jpg?v=1764720516&width=500" alt="Cesta Paixão e Doçura"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/Cesta_Paixao_e_Docura.jpg?v=1764720531&width=500" alt="Cesta Paixão e Doçura"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/cesta-paixao-e-docura'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Cesta Paixão e Doçura</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 359,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Cesta+Paix%C3%A3o+e+Do%C3%A7ura" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-5">
+              <div class="rf-card__media">
+                <a href="/products/cesta-explosao-de-chocolates" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/CestaExplosaodeChocolate.jpg?v=1776390752&width=500" alt="Cesta Explosão de Chocolates"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/CestaExplosaodeChocolate.jpg?v=1776390752&width=500" alt="Cesta Explosão de Chocolates"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/cesta-explosao-de-chocolates'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Cesta Explosão de Chocolates</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 179,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Cesta+Explos%C3%A3o+de+Chocolates" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-5">
+              <div class="rf-card__media">
+                <a href="/products/cesta-ursinho-carinhoso" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/CestaUrsinhoCarinhoso.jpg?v=1776391364&width=500" alt="Cesta Ursinho Carinhoso"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/CestaUrsinhoCarinhoso.jpg?v=1776391364&width=500" alt="Cesta Ursinho Carinhoso"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/cesta-ursinho-carinhoso'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Cesta Ursinho Carinhoso</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 259,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Cesta+Ursinho+Carinhoso" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-5">
+              <div class="rf-card__media">
+                <a href="/products/box-floral-de-lirios-e-rosas" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/BoxFloraldeLirioseRosas_-_Floricultura_Rancho_das_Plantas.jpg?v=1762388453&width=500" alt="Box Floral de Lírios e Rosas"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/BoxFloraldeLirioseRosas_-_Floricultura_Rancho_das_Plantas.jpg?v=1762388453&width=500" alt="Box Floral de Lírios e Rosas"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/box-floral-de-lirios-e-rosas'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Box Floral de Lírios e Rosas</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 319,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Box+Floral+de+L%C3%ADrios+e+Rosas" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-5">
+              <div class="rf-card__media">
+                <a href="/products/buque-eloria-balao-eu-te-amo" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/BuqueEloria_Balao_EuTeamo.jpg?v=1781053744&width=500" alt="Buquê Elória + Balão “Eu te Amo&quot;"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/BuqueEloria_Balao_EuTeamo.jpg?v=1781053744&width=500" alt="Buquê Elória + Balão “Eu te Amo&quot;"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/buque-eloria-balao-eu-te-amo'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Buquê Elória + Balão “Eu te Amo"</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 169,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Buqu%C3%AA+El%C3%B3ria+%2B+Bal%C3%A3o+%E2%80%9CEu+te+Amo%22" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div><div class="rf-card" data-rf-product-card data-rf-product-cat="cat-5">
+              <div class="rf-card__media">
+                <a href="/products/cesta-jardim-floral" style="position:absolute;inset:0;z-index:1;"><img class="rf-card__img--base" src="https://ranchodasflores.com/cdn/shop/files/CestaJardimFloral.jpg?v=1776390947&width=500" alt="Cesta Jardim Floral"><img class="rf-card__img--hover" src="https://ranchodasflores.com/cdn/shop/files/Cesta_Jardim_Floral.jpg?v=1776390988&width=500" alt="Cesta Jardim Floral"></a>
+
+                <div class="rf-card__badges"></div>
+
+                <button class="rf-card__wish" data-rf-wish aria-label="Favoritar" style="z-index:2;">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+
+                </button>
+                <div class="rf-card__cta-slide" style="z-index:2;">
+                  <button onclick="window.location.href='/products/cesta-jardim-floral'">Escolher Opções</button>
+                </div>
+              </div>
+
+              <div class="rf-card__info">
+                <div class="rf-card__stars">
+                  ★★★★★ <span class="rf-card__reviews">(avaliações)</span>
+                </div>
+                <h3 class="rf-card__name">Cesta Jardim Floral</h3>
+                <div class="rf-card__price-row">
+                  <span class="rf-card__price">R$ 289,00</span></div>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1%21+Quero+comprar%3A+Cesta+Jardim+Floral" target="_blank" rel="noopener" class="rf-card__wa">
+                  <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Comprar no WhatsApp
+                </a>
+              </div>
+            </div></div></div>
+  </section>
+</div>
+
+
+</div><div id="shopify-section-template--28115797311853__rancho_editorial_banner_in9BLt" class="shopify-section"><div class="rf-scope">
+  <section class="rf-editorial">
+    <div class="rf-editorial__img"><img src="https://ranchodasflores.com/cdn/shop/files/dani_com_buque_de_rosas.jpg?v=1784240118&width=900" alt="Rosas Vermelhas"><div class="rf-editorial__scrim"></div>
+      <div class="rf-editorial__img-body"><h3 class="rf-editorial__img-title rf-font-display">Rosas Vermelhas</h3>
+        <p class="rf-editorial__img-desc">O presente mais icônico para expressar amor. Rosas selecionadas, entregues com elegância.</p><a href="/collections/buques-de-rosas" class="rf-btn rf-btn-outline-white" style="align-self:flex-start;">
+            Ver Produto <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="M13 5l7 7-7 7"/></svg>
+
+          </a></div>
+    </div>
+
+    <div class="rf-editorial__panel"><p class="rf-editorial__eyebrow">Presente perfeito</p><h2 class="rf-editorial__title rf-font-display">Presenteie com Amor & Elegância</h2>
+      <p class="rf-editorial__desc">Nossas composições florais são criadas para transmitir sentimentos que as palavras não conseguem expressar.</p><div class="rf-editorial__stats"><div class="rf-editorial__stat">
+              <div class="rf-editorial__stat-num rf-font-display">500+</div>
+              <div class="rf-editorial__stat-label">Arranjos únicos</div>
+            </div><div class="rf-editorial__stat">
+              <div class="rf-editorial__stat-num rf-font-display">90min</div>
+              <div class="rf-editorial__stat-label">Entrega expressa</div>
+            </div><div class="rf-editorial__stat">
+              <div class="rf-editorial__stat-num rf-font-display">5★</div>
+              <div class="rf-editorial__stat-label">Avaliação geral</div>
+            </div><div class="rf-editorial__stat">
+              <div class="rf-editorial__stat-num rf-font-display">24h</div>
+              <div class="rf-editorial__stat-label">Suporte WhatsApp</div>
+            </div></div><div class="rf-editorial__ctas"><a href="/collections/presentes-com-docura" class="rf-btn rf-btn-white">
+            Ver Coleção <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="M13 5l7 7-7 7"/></svg>
+
+          </a><a href="https://wa.me/5511999999999" target="_blank" rel="noopener" class="rf-btn rf-btn-outline-white">
+            <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Pedir no WhatsApp
+          </a></div>
+    </div>
+  </section>
+</div>
+
+
+</div><div id="shopify-section-template--28115797311853__rancho_testimonials_XG7my7" class="shopify-section"><div class="rf-scope">
+  <section class="rf-section rf-section-white">
+    <div class="rf-container">
+      <div class="rf-center" style="margin-bottom:48px;"><p class="rf-eyebrow">Depoimentos</p><h2 class="rf-h2 rf-font-display">O que dizem<br>nossos clientes</h2>
+      </div><div class="rf-testimonials-carousel">
+          <button class="rf-testimonials-arrow rf-testimonials-arrow--prev" data-rf-testimonials-prev aria-label="Anterior"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+</button>
+          <div class="rf-testimonials-track" data-rf-testimonials-track><div class="rf-testimonial">
+                <div class="rf-testimonial__stars">★★★★★</div>
+                <p class="rf-testimonial__text">"Ótima experiência Super recomendo ! Nota 10000 obrigada ."</p>
+                <div class="rf-testimonial__footer">
+                  <div class="rf-testimonial__avatar">R</div>
+                  <div>
+                    <div class="rf-testimonial__name">Rosangela Oliveira</div>
+                    <div class="rf-testimonial__city"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+ São Paulo</div>
+                  </div>
+                </div>
+              </div><div class="rf-testimonial">
+                <div class="rf-testimonial__stars">★★★★★</div>
+                <p class="rf-testimonial__text">"Vcs são maravilhosos e muito competentes, atendimento nota 10"</p>
+                <div class="rf-testimonial__footer">
+                  <div class="rf-testimonial__avatar">A</div>
+                  <div>
+                    <div class="rf-testimonial__name">Andreia Pereira</div>
+                    <div class="rf-testimonial__city"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+ São Paulo</div>
+                  </div>
+                </div>
+              </div><div class="rf-testimonial">
+                <div class="rf-testimonial__stars">★★★★★</div>
+                <p class="rf-testimonial__text">"Foi uma excelente experiência. A Júlia foi super prestativa, cordial e transmitiu muita segurança e conhecimento do produto. As flores foram entregue no horário combinado, muito bem embaladas e cheirosas."</p>
+                <div class="rf-testimonial__footer">
+                  <div class="rf-testimonial__avatar">E</div>
+                  <div>
+                    <div class="rf-testimonial__name">Edileuza Ferreira</div>
+                    <div class="rf-testimonial__city"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+ São Paulo</div>
+                  </div>
+                </div>
+              </div><div class="rf-testimonial">
+                <div class="rf-testimonial__stars">★★★★★</div>
+                <p class="rf-testimonial__text">"Atendimento fantástico! Tudo perfeito desde o atendimento a entrega. Recomendo"</p>
+                <div class="rf-testimonial__footer">
+                  <div class="rf-testimonial__avatar">G</div>
+                  <div>
+                    <div class="rf-testimonial__name">Gustavo Costa</div>
+                    <div class="rf-testimonial__city"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+ São Paulo</div>
+                  </div>
+                </div>
+              </div><div class="rf-testimonial">
+                <div class="rf-testimonial__stars">★★★★★</div>
+                <p class="rf-testimonial__text">"Atendimento perfeito buquê maravilhoso tudo nos conformes maravilhosos"</p>
+                <div class="rf-testimonial__footer">
+                  <div class="rf-testimonial__avatar">N</div>
+                  <div>
+                    <div class="rf-testimonial__name">Nikollas Souza</div>
+                    <div class="rf-testimonial__city"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+ São Paulo</div>
+                  </div>
+                </div>
+              </div><div class="rf-testimonial">
+                <div class="rf-testimonial__stars">★★★★★</div>
+                <p class="rf-testimonial__text">"Ótimo atendimento
+Amo tudo que elas fazem!"</p>
+                <div class="rf-testimonial__footer">
+                  <div class="rf-testimonial__avatar">M</div>
+                  <div>
+                    <div class="rf-testimonial__name">May Santos</div>
+                    <div class="rf-testimonial__city"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+ São Paulo</div>
+                  </div>
+                </div>
+              </div><div class="rf-testimonial">
+                <div class="rf-testimonial__stars">★★★★★</div>
+                <p class="rf-testimonial__text">"Quero agradecer pelo atendimento fantástico e personalizado que tive pela Dani, chegou tudo perfeitooooo, peças MARAVILHOSAS, minha eterna gratidão ❤️❤️🥰🥰🥰
+
+Podem comprar sem medooo, risco de se apaixonar e ficar viciadas hahahaha
+
+Ameeeeei, que Deus abençoe sempre 🙌🏻"</p>
+                <div class="rf-testimonial__footer">
+                  <div class="rf-testimonial__avatar">M</div>
+                  <div>
+                    <div class="rf-testimonial__name">Mayara Silva</div>
+                    <div class="rf-testimonial__city"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+ São Paulo</div>
+                  </div>
+                </div>
+              </div><div class="rf-testimonial">
+                <div class="rf-testimonial__stars">★★★★★</div>
+                <p class="rf-testimonial__text">"Atendimento incrível! Pedi para entregar um buquê e mandaram tudo certinho e muito rápido. Muito obrigada!!"</p>
+                <div class="rf-testimonial__footer">
+                  <div class="rf-testimonial__avatar">J</div>
+                  <div>
+                    <div class="rf-testimonial__name">José Pereira</div>
+                    <div class="rf-testimonial__city"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+ São Paulo</div>
+                  </div>
+                </div>
+              </div></div>
+          <button class="rf-testimonials-arrow rf-testimonials-arrow--next" data-rf-testimonials-next aria-label="Próximo"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+</button>
+        </div><div class="rf-center" style="margin-top:40px;">
+          <p style="font-size:15px;color:#666;margin:0 0 16px;">Já comprou com a gente? Deixe sua avaliação no Google!</p>
+          <a href="https://g.page/r/CV-XlHPSjh_bEBM/review" target="_blank" rel="noopener" class="rf-btn rf-btn-outline-green">
+            <svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ Avaliar no Google
+          </a>
+        </div></div>
+  </section>
+</div>
+
+
+</div><div id="shopify-section-template--28115797311853__rancho_newsletter_CRaNHk" class="shopify-section"><div class="rf-scope">
+  <section class="rf-newsletter"><img src="https://ranchodasflores.com/cdn/shop/files/plant2.png?v=1783310293&width=1600" alt=""><div class="rf-newsletter__scrim"></div>
+
+    <div class="rf-newsletter__body"><p class="rf-newsletter__eyebrow">Lista VIP</p><h2 class="rf-newsletter__title rf-font-display">Receba ofertas<br>exclusivas</h2>
+      <p class="rf-newsletter__desc">Preencha e ganhe 10% de desconto na primeira compra. Novidades e inspirações florais toda semana.</p>
+
+      <div data-rf-wa-newsletter data-wa-number="5511952891465" data-discount-code="PrimeiracompraRancho">
+        <div data-rf-wa-newsletter-form>
+          <div class="rf-newsletter__form">
+            <input
+              type="text"
+              class="rf-newsletter__input"
+              placeholder="Seu nome"
+              data-rf-wa-name
+            >
+            <input
+              type="tel"
+              inputmode="numeric"
+              class="rf-newsletter__input"
+              placeholder="Seu WhatsApp com DDD"
+              data-rf-wa-phone
+              required
+            >
+          </div>
+          <button type="button" class="rf-newsletter__submit" data-rf-wa-submit style="width:100%;margin-top:12px;">Quero 10% off</button>
+        </div>
+        <p class="rf-newsletter__error" data-rf-wa-error hidden></p>
+
+        <div class="rf-newsletter__success" data-rf-wa-success hidden>
+          🌸 Perfeito! Em breve você receberá nossas novidades.
+          <div class="rf-newsletter__code" data-rf-wa-code>PrimeiracompraRancho</div>
+        </div>
+      </div>
+
+      <p class="rf-newsletter__fine">Seu cupom estará disponível logo após o preenchimento.</p>
+    </div>
+  </section>
+</div>
+
+
+</div>
+    </main>
+
+    
+
+<!-- BEGIN sections: footer-group -->
+<div id="shopify-section-sections--28115794166125__rancho_footer_dYVc9F" class="shopify-section shopify-section-group-footer-group"><div class="rf-scope">
+  <footer class="rf-footer">
+    <div class="rf-container rf-footer__inner">
+      <div class="rf-footer__grid">
+        <div class="rf-footer__brand">
+          <div class="rf-footer__brand-row">
+            <img src="assets/logo.webp" alt="Aurora Flores e Presentes" style="height:90px;width:auto;">
+          </div>
+          <p class="rf-footer__desc">Flores frescas e presentes especiais entregues com amor em toda a região de São Paulo.</p>
+          <div class="rf-footer__socials"><a href="#" target="_blank" rel="noopener" class="rf-footer__social-btn"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor" stroke="none"/></svg>
+</a><a href="#" target="_blank" rel="noopener" class="rf-footer__social-btn"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a5 5 0 0 0-5 5v2H6v4h2v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1h3z"/></svg>
+</a><a href="https://wa.me/5511952891465" target="_blank" rel="noopener" class="rf-footer__social-btn rf-wa"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+</a>
+          </div>
+        </div><div>
+              <h4 class="rf-footer__col-title">Informações</h4>
+              <ul class="rf-footer__list"><li><a href="/pages/floricultura-em-sao-paulo">Sobre Nós</a></li><li><a href="/pages/politica-de-trocas">Trocas & Devoluções</a></li><li><a href="/pages/politica-de-privacidade">Privacidade</a></li><li><a href="/pages/formas-de-pagamento">Formas de Pagamento</a></li><li><a href="/pages/contato-de-floricultura">Contato/FAQ </a></li></ul>
+            </div><div>
+              <h4 class="rf-footer__col-title">Loja</h4>
+              <ul class="rf-footer__list"><li><a href="/collections/buques-de-rosas">Buquês de Rosas</a></li><li><a href="/collections/buques-com-girassol">Girassóis</a></li><li><a href="/collections/buques-de-lirios">Lírios & Orquídeas</a></li><li><a href="/collections/cestas-e-presentes">Cestas & Presentes</a></li><li><a href="/collections/cestas-de-cafe">Café da Manhã</a></li><li><a href="/collections/canecas-romanticas">Canecas</a></li></ul>
+            </div><div>
+          <h4 class="rf-footer__col-title">Contato</h4>
+          <ul class="rf-footer__list" style="gap:16px;">
+            <li class="rf-footer__contact-item"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+ <span>São Paulo – SP, toda a região metropolitana</span></li>
+            <li class="rf-footer__contact-item"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+ <a href="https://wa.me/5511952891465">(11) 9 5289-1465</a></li>
+            <li class="rf-footer__contact-item"><svg class="rf-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6l9 7 9-7"/></svg>
+ <span>danielaauroraflores@gmail.com</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="rf-footer__bottom">
+        <p>© 2026 Aurora Flores e Presentes. Todos os direitos reservados.</p>
+        <div class="rf-footer__payments"><span class="rf-footer__payment-chip">Visa</span><span class="rf-footer__payment-chip">Mastercard</span><span class="rf-footer__payment-chip">Elo</span><span class="rf-footer__payment-chip">Amex</span><span class="rf-footer__payment-chip">Pix</span><span class="rf-footer__payment-chip">Boleto</span></div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+</div>
+<!-- END sections: footer-group -->
+
+</body>
+</html>
